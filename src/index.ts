@@ -7,6 +7,7 @@ import {
 import * as fs from "fs";
 import * as path from "path";
 import { glob } from "glob";
+import 'dotenv/config';
 
 // ---------------------------------------------------------------
 // Types
